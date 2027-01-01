@@ -69,7 +69,7 @@ jobs:
           security delete-keychain build.keychain || true
 
       - name: Upload artifact (x86_64 DMG)
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: MotionSmith-macos-x86_64.dmg
           path: dist/MotionSmith-macos-x86_64.dmg
@@ -137,7 +137,7 @@ jobs:
           security delete-keychain build.keychain || true
 
       - name: Upload artifact (arm64 DMG)
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: MotionSmith-macos-arm64.dmg
           path: dist/MotionSmith-macos-arm64.dmg
